@@ -128,7 +128,7 @@ function initWorkDetail() {
                         const bvId = bvMatch ? bvMatch[0] : '';
                         if (bvId) {
                             workDetailImage.innerHTML = `
-                                <iframe src="https://player.bilibili.com/player.html?bvid=${bvId}&page=1&high_quality=1&danmaku=0" 
+                                <iframe src="https://m.bilibili.com/video/${bvId}" 
                                         scrolling="no" border="0" frameborder="no" framespacing="0" 
                                         allowfullscreen="true" width="100%" height="100%" 
                                         style="object-fit: cover;"></iframe>
